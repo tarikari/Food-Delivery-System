@@ -1,0 +1,232 @@
+.menus-page {
+  width: 100%;
+  min-width: 0;
+  padding: 34px 0 70px;
+}
+
+.menus-header {
+  padding: clamp(34px, 6vw, 62px) clamp(22px, 5vw, 58px);
+  border-radius: 24px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 90% 5%, rgb(246 183 60 / 22%), transparent 34%),
+    linear-gradient(128deg, #111 10%, #20201e 100%);
+}
+
+.menus-eyebrow {
+  margin: 0 0 12px;
+  color: #f6b73c;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.menus-header h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 6.5vw, 4.8rem);
+  font-weight: 900;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+
+.menus-header > p:not(.menus-eyebrow) {
+  max-width: 620px;
+  margin: 16px 0 0;
+  color: #d3d0c9;
+  font-size: clamp(1rem, 2vw, 1.12rem);
+  line-height: 1.6;
+}
+
+.menus-search {
+  width: min(100%, 480px);
+  min-height: 52px;
+  margin-top: 24px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  color: #c77d16;
+  background: #fff;
+}
+
+.menus-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  color: #171717;
+  background: transparent;
+  font: inherit;
+  font-size: 0.94rem;
+}
+
+.menus-search input::placeholder {
+  color: #777;
+}
+
+.menus-search:focus-within {
+  outline: 3px solid rgb(246 183 60 / 45%);
+  outline-offset: 2px;
+}
+
+.menus-back-link {
+  width: fit-content;
+  margin: 26px 0 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #171717;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.menus-back-link:hover {
+  color: #a15f00;
+}
+
+.menus-back-link:focus-visible {
+  outline: 3px solid #c77d16;
+  outline-offset: 3px;
+}
+
+.menus-list {
+  margin-top: 28px;
+  display: grid;
+  gap: 17px;
+}
+
+.menu-restaurant {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid #eeece8;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgb(27 24 18 / 4%);
+}
+
+.menu-restaurant__header {
+  padding-bottom: 18px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 22px;
+  border-bottom: 1px solid #eeece8;
+}
+
+.menu-restaurant__cuisine {
+  margin: 0 0 6px;
+  color: #9a5b08;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.menu-restaurant__header h2 {
+  margin: 0;
+  color: #171717;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.menu-restaurant__description {
+  max-width: 450px;
+  margin: 0;
+  color: #686560;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.menu-category-grid {
+  padding-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+}
+
+.menu-category {
+  padding: 15px 16px;
+  border-radius: 12px;
+  background: #faf8f3;
+}
+
+.menu-category h3 {
+  margin: 0 0 10px;
+  color: #9a5b08;
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.menu-category ul {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 7px;
+  list-style: none;
+}
+
+.menu-category li {
+  position: relative;
+  padding-left: 14px;
+  color: #4f4c46;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.menu-category li::before {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  color: #c77d16;
+  content: '•';
+  font-weight: 900;
+}
+
+.menus-empty {
+  margin-top: 28px;
+  padding: 30px 18px;
+  border: 1px dashed #d8d4cc;
+  border-radius: 14px;
+  color: #686560;
+  text-align: center;
+}
+
+.menus-empty h2 {
+  margin: 0 0 12px;
+  color: #171717;
+  font-size: 1.35rem;
+}
+
+.menus-empty a {
+  color: #9a5b08;
+  font-weight: 800;
+}
+
+.menus-disclaimer {
+  margin: 22px 0 0;
+  color: #777;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .menus-page {
+    padding-top: 18px;
+  }
+
+  .menus-header {
+    border-radius: 20px;
+  }
+
+  .menu-restaurant__header {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
